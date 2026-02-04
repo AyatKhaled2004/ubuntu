@@ -5,7 +5,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6.0.2
       - name: Run _Tests
-        run: docker build -t devops:v3 .
+        run: docker build -t ayatkhaled/docker-hub:v3 .
   test:
     runs-on: ubuntu-latest
     steps:
