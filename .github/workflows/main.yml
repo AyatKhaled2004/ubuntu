@@ -1,0 +1,19 @@
+on: [push]
+jobs:
+  build_and_test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6.0.2
+      - name: Run _Tests
+        run: docker build -t devops:v3 .
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6.0.2
+      - name: Tests
+        run: echo"eco-system"
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: deploy
+        run: docker run devops
