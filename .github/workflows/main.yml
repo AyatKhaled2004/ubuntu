@@ -8,7 +8,7 @@ jobs:
         run: |
           docker build -t ayatkhaled/docker-hub:v3 
           docker push ayatkhaled/docker-hub:v3 
-          echo "ayat1234" | docker login -u ayatkhaled --password-stdin
+          echo "${{ secrets.DOCKER-TOKEN}}" | docker login -u ayatkhaled --password-stdin
           
   test:
     runs-on: ubuntu-latest
